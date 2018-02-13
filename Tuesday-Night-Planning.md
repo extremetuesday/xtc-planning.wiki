@@ -1,10 +1,10 @@
 
 ## Upcoming Events
 
-| Date | Host | Topic | Notes |
-|------|------|-------|-------|
+| Date       | Host | Topic | Notes |
+|------------|------|-------|-------|
 | 2018-02-20 | TBD | [Cognitive Distortions](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/kbqkcpyxdbbc/) | |
-| 2018-03-06 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/kbqkcpyxfbjb/) | |
+| 2018-03-06 | Samir | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/kbqkcpyxfbjb/) | |
 | 2018-03-20 | Joe | [Elisabeth Hendrickson presents...](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/kbqkcpyxfbbc/) | |
 | 2018-04-03 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/kbqkcpyxgbfb/) | |
 | 2018-04-17 | TBD | TBD | |
