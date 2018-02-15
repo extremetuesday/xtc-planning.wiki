@@ -1,6 +1,8 @@
 
 ## Upcoming Events
 
+XTC Coordinators can volunteer to host an event. Put your name in the table below, and update the corresponding details in Meetup. Guidelines of the duties of an event host can be found on the [Event Playbook](Event-Playbook) page.
+
 | Date       | Host | Topic | Notes |
 |------------|------|-------|-------|
 | 2018-02-20 | Joe | [Cognitive Distortions](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/kbqkcpyxdbbc/) | |
