@@ -7,7 +7,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 |------------|------|-------|---------------------|
 | 2018-03-06 | Samir | [Non-Violent Communication](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/kbqkcpyxfbjb/) | Joe Schmetzer |
 | 2018-03-20 | Joe | [Elisabeth Hendrickson presents...](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/kbqkcpyxfbbc/) | Elisabeth Hendrickson |
-| 2018-04-03 | Jtf | [Mentoring](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/kbqkcpyxgbfb/) |
+| 2018-04-03 | Jtf | [Mentoring](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/kbqkcpyxgbfb/) | Hemal Varambhia, Tim Mackinnon, Jason Gorman |
 | 2018-04-17 | TomA | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/kbqkcpyxgbwb/) | |
 | 2018-05-01 | TBD | TBD | |
 | 2018-05-15 | TBD | TBD | |
