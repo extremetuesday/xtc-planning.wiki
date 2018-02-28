@@ -2,11 +2,15 @@ These are guidelines and suggestions to help an XTC event host prepare and run t
 
 ## Pre Event
 
-* **More Than 2 weeks before the event**:
+* **More than 2 weeks before the event**:
   * A coordinator needs to volunteer to host (see [Tuesday Night Planning](Tuesday-Night-Planning))
-* **Between 2 weeks and 1 week before the event**:
-  * Work with the topic proposer to add an description to the event on Meetup 
+* **2 weeks before the event** (at the previous event):
+  * Request for proposals, typically with a dot-voting system (or hands in the air)
+  * Get the contact details of the winning proposer
+* **At least 10 days before the event**:
+  * Request a topic description of a paragraph or two (and an optional picture) from the proposer
   * Determine if the topic proposer needs any extra materials, or if they need a specific room layout
+  * Add the meetup description to the Meetup event
 * **Less than 1 week before the event**:
   * Promote the event
     * Meetup
