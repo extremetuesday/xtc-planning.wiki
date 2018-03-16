@@ -8,16 +8,16 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 | 2018-03-20 | Joe | [Care and Feeding of Feedback Loops](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/kbqkcpyxfbbc/) | Elisabeth Hendrickson |
 | 2018-04-03 | Jtf | [Mentoring](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/kbqkcpyxgbfb/) | Hemal Varambhia, Tim Mackinnon, Jason Gorman, Barry Cranford |
 | 2018-04-17 | TomA | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/kbqkcpyxgbwb/) | |
-| 2018-05-01 | TBD | TBD | |
-| 2018-05-15 | TBD | TBD | |
-| 2018-06-05 | TBD | TBD | |
-| 2018-06-19 | TBD | TBD | |
-| 2018-07-03 | TBD | TBD | |
-| 2018-07-17 | TBD | TBD | |
-| 2018-08-07 | TBD | TBD | |
-| 2018-08-21 | TBD | TBD | |
-| 2018-09-04 | TBD | TBD | |
-| 2018-09-18 | TBD | TBD | |
+| 2018-05-01 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxhbcb/) | |
+| 2018-05-15 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxhbtb/) | |
+| 2018-06-05 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxjbhb/) | |
+| 2018-06-19 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxjbzb/) | |
+| 2018-07-03 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxkbfb/) | |
+| 2018-07-17 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxkbwb/) | |
+| 2018-08-07 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxlbkb/) | |
+| 2018-08-21 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxlbcc/) | |
+| 2018-09-04 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxmbgb/) | |
+| 2018-09-18 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxmbxb/) | |
 
 ## Past Events
 
