@@ -10,11 +10,10 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 | 2018-04-17 | TomA | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/kbqkcpyxgbwb/) | |
 | 2018-05-01 | TBD | TBD | |
 | 2018-05-15 | TBD | TBD | |
-| 2018-05-29 | TBD | TBD | |
-| 2018-06-12 | TBD | TBD | |
-| 2018-06-26 | TBD | TBD | |
-| 2018-07-10 | TBD | TBD | |
-| 2018-07-24 | TBD | TBD | |
+| 2018-06-05 | TBD | TBD | |
+| 2018-06-19 | TBD | TBD | |
+| 2018-07-03 | TBD | TBD | |
+| 2018-07-17 | TBD | TBD | |
 | 2018-08-07 | TBD | TBD | |
 | 2018-08-21 | TBD | TBD | |
 | 2018-09-04 | TBD | TBD | |
