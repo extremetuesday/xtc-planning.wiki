@@ -4,4 +4,8 @@ The password to this account is kept privately by the Club secretaries. The coor
 
 ## Usage Guidelines
 
-TBD
+* Direct tweets:
+  * The @extremetuesday account only ever directly tweets information about XTC events (announcements)
+* Retweets:
+  * On a Tuesday night event, I will check to see if anyone is tweeting about the event, and retweet any that are appropriate. Often this is just my personal @tumbarumba account, but I live in hope :-)
+  * Sometimes people ask for retweets of other materials. Sometimes I will oblige, if I think it's interesting, relevant and not to spammy to the followers of the @extremetuesday account (e.g. I'll often retweet #XProLo and #LOL announcements)
