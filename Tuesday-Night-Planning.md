@@ -7,7 +7,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 |------------|------|-------|---------------------|
 | 2018-05-15 | Matt | [Failure Modes in XP](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxhbtb/) | Joe Schmetzer |
 | 2018-06-05 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxjbhb/) | |
-| 2018-06-19 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxjbzb/) | |
+| 2018-06-19 | Samir | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxjbzb/) | |
 | 2018-07-03 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxkbfb/) | |
 | 2018-07-17 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxkbwb/) | |
 | 2018-08-07 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxlbkb/) | |
