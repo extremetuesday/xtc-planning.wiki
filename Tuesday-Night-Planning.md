@@ -5,8 +5,6 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2018-05-15 | Matt | [Failure Modes in XP](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxhbtb/) | Joe Schmetzer |
-| 2018-06-05 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxjbhb/) | |
 | 2018-06-19 | Samir | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxjbzb/) | |
 | 2018-07-03 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxkbfb/) | |
 | 2018-07-17 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxkbwb/) | |
@@ -19,6 +17,8 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2018-06-05 | Ian | [Burnout](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxjbhb/) | Denise Yu |
+| 2018-05-15 | Matt | [Failure Modes in XP](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxhbtb/) | Joe Schmetzer |
 | 2018-05-01 | Matt | [Advanced Agile Software Engineering](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxhbcb/) | Tom Gilb |
 | 2018-04-17 | TomA | [Dealing with Mistakes](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/kbqkcpyxgbwb/) | Ania Makes |
 | 2018-04-03 | Jtf | [Mentoring](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/kbqkcpyxgbfb/) | Hemal Varambhia |
