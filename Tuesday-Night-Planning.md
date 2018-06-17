@@ -5,7 +5,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2018-06-19 | Samir | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxjbzb/) | |
+| 2018-06-19 | Samir | [Breaking Into New Careers](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/251402375/) | |
 | 2018-07-03 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxkbfb/) | |
 | 2018-07-17 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxkbwb/) | |
 | 2018-08-07 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxlbkb/) | |
