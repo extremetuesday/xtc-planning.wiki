@@ -4,10 +4,14 @@ These are guidelines and suggestions to help an XTC event host prepare and run t
 
 * **More than 2 weeks before the event**:
   * A coordinator needs to volunteer to host (see [Tuesday Night Planning](Tuesday-Night-Planning))
+  * The host is responsible for finding a volunteer to the subsequent event. This is needed, because the host duties start more than 2 weeks before the event.
+    * If there is no volunteer already, email [the coordinators](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/members/?op=leaders), and ask for a volunteer. Include a link to the playbook (this page).
 * **2 weeks before the event** (at the previous event):
   * Request for proposals, typically with a dot-voting system (or hands in the air)
-  * Get the contact details of the winning proposer
+  * Get the contact details of the winning proposer, and give them to the next host.
+  * Update the title of the next topic on [Meetup](https://www.meetup.com/eXtreme-Tuesday-Club-XTC) and on [Tuesday Night Planning](Tuesday-Night-Planning).
 * **At least 10 days before the event**:
+  * **This is important**. Meetup will automatically notify members 6 days before the event. The event details need to be finalised before this happens.
   * Request a topic description of a paragraph or two (and an optional picture) from the proposer
   * Determine if the topic proposer needs any extra materials, or if they need a specific room layout
   * Add the meetup description to the Meetup event
