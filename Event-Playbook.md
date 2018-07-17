@@ -14,6 +14,8 @@ These are guidelines and suggestions to help an XTC event host prepare and run t
   * **This is important**. Meetup will automatically notify members 6 days before the event. The event details need to be finalised before this happens.
   * Request a topic description of a paragraph or two (and an optional picture) from the proposer
   * Determine if the topic proposer needs any extra materials, or if they need a specific room layout
+    * If you need to contact the City Pride, email Luigi Stancanelli; his email is firstname.lastname at GMail
+    * The City Pride has a television that we have borrowed in the past
   * Add the meetup description to the Meetup event
 * **Less than 1 week before the event**:
   * Promote the event
@@ -27,7 +29,7 @@ These are guidelines and suggestions to help an XTC event host prepare and run t
 ## Running the Event
 
 * **Between 18:00 and 18:30**:
-  * Introduce yourself to the bar staff (usually Vinnie or Luigi)
+  * Introduce yourself to the bar staff (usually Vinnie or Luigi; Luigi is the big guy with the little goatee)
   * Set up the room into an alternate layout, if required
 * **Between 18:30 and 19:00**:
   * Welcome attendees
