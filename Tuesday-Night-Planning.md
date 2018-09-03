@@ -7,7 +7,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 |------------|------|-------|---------------------|
 | 2018-08-07 | Joe | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxlbkb/) | |
 | 2018-08-21 | Matt | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxlbcc/) | |
-| 2018-09-04 | JOe | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxmbgb/) | |
+| 2018-09-04 | Joe | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxmbgb/) | |
 | 2018-09-18 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxmbxb/) | |
 
 ## Past Events
