@@ -5,15 +5,15 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2018-08-07 | Joe | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxlbkb/) | |
-| 2018-08-21 | Matt | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxlbcc/) | |
-| 2018-09-04 | Joe | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxmbgb/) | |
-| 2018-09-18 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxmbxb/) | |
 
 ## Past Events
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2018-09-18 | TomA/Joe | [Post-Agile](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxmbxb/) | TomA |
+| 2018-09-04 | Joe | [Empathy vs Kindness](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxmbgb/) | Tom Johnson |
+| 2018-08-21 | Matt | [Wardley Maps](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxlbcc/) | Joe |
+| 2018-08-07 | Edward | [Bring Your Own Topic](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxlbkb/) | N/A |
 | 2018-07-17 | TomA | [Cultivating Observational Skills](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxkbwb/) | Mohinder Khosla |
 | 2018-07-05 | TomA | [Agile Clinic](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxkbfb/) | Tom |
 | 2018-06-19 | Samir | [Breaking Into New Careers](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/251402375/) | Kimberley Johnston |
