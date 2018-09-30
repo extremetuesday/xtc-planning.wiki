@@ -7,6 +7,10 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 |------------|------|-------|---------------------|
 | 2018-10-02 | Joe | [To estimate or not to estimate, that is the question](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxnbdb/) | Alan Kelly |
 | 2018-10-16 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxnbvb/) |  |
+| 2018-11-06 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxpbjb/) |  |
+| 2018-11-20 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxpbbc/) |  |
+| 2018-12-04 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxqbgb/) |  |
+| 2018-12-18 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxqbxb/) |  |
 
 ## Past Events
 
