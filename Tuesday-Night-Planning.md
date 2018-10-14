@@ -5,8 +5,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2018-10-02 | Joe | [To estimate or not to estimate, that is the question](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxnbdb/) | Alan Kelly |
-| 2018-10-16 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxnbvb/) |  |
+| 2018-10-16 | ? | [Have we given up on exploring better ways of testing?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxnbvb/) | Peter Brown |
 | 2018-11-06 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxpbjb/) |  |
 | 2018-11-20 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxpbbc/) |  |
 | 2018-12-04 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxqbgb/) |  |
@@ -16,6 +15,8 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2018-10-09 | Joe | [Data Science the Agile Way](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/255212302/) | Christos Hadjinikolis |
+| 2018-10-02 | Joe | [To estimate or not to estimate, that is the question](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxnbdb/) | Alan Kelly |
 | 2018-09-18 | TomA/Joe | [Post-Agile](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxmbxb/) | TomA |
 | 2018-09-04 | Joe | [Empathy vs Kindness](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxmbgb/) | Tom Johnson |
 | 2018-08-21 | Matt | [Wardley Maps](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxlbcc/) | Joe |
