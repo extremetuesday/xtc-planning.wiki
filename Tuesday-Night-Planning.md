@@ -6,7 +6,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
 | 2018-10-16 | Liz | [Have we given up on exploring better ways of testing?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxnbvb/) | Peter Brown |
-| 2018-11-06 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxpbjb/) |  |
+| 2018-11-06 | Ian | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxpbjb/) |  |
 | 2018-11-20 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxpbbc/) |  |
 | 2018-12-04 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxqbgb/) |  |
 | 2018-12-18 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxqbxb/) |  |
