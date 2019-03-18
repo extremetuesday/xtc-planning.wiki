@@ -17,7 +17,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 | 2019-02-19 | Jeff | [Rethinking the xUnit Model - a case study](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzdbzb/) | Duncan McGregor |
 | 2019-02-05 | Ian | [Consumer Driven Contracts](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzdbhb/) | Manoj Kurien, Raul Rodriguez and Robert Moore |
 | 2019-01-22 | ? | [Refactoring Golf](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzcbtb/) | ? |
-| 2019-01-08 | Matt | [test && commit || revert](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzcbcb/) | ? |
+| 2019-01-08 | Matt | [test and commit or revert](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzcbcb/) | ? |
 | 2018-12-18 | ? | [Extreme Tuesday Club Retrospective](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxqbxb/) | ? |
 | 2018-12-04 | Joe | [Is TDD the Best Way to Teach New Developers How to Code?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/zblzlpyxqbgb/) | Henry Cooksley |
 | 2018-11-20 | Ian | [Staying Disciplined in Technically Unfamiliar Environments](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ljlzlpyxpbbc/) | Rob Moore |
