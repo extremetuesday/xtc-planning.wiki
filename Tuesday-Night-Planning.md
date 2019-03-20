@@ -23,7 +23,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2019-03-19 | Tom | [(none)](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzfbzb/) | ? |
+| 2019-03-19 | Tom | [(none)](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzfbzb/) | (none) |
 | 2019-03-05 | Ian | [Weird things I learned from Cynefin & Wardley Mapping](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzfbhb/) | Liz Keogh |
 | 2019-02-19 | Jeff | [Rethinking the xUnit Model - a case study](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzdbzb/) | Duncan McGregor |
 | 2019-02-05 | Ian | [Consumer Driven Contracts](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzdbhb/) | Manoj Kurien, Raul Rodriguez and Robert Moore |
