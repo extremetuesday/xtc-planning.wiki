@@ -21,7 +21,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2019-04-16 | Edward | [TBC - Introducing Sprints](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzgbvb/) | Anita Woodruff |
+| 2019-04-16 | Edward | [Sprint planning & stand-ups - first steps & best practices](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzgbvb/) | Anita Woodruff |
 | 2019-04-02 | Tom | [The struggle between management and developers over technical debt](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzgbdb/) | Colm O'Connor and Dafydd Rees |
 | 2019-03-19 | Tom | [(none)](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzfbzb/) | (none) |
 | 2019-03-05 | Ian | [Weird things I learned from Cynefin & Wardley Mapping](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzfbhb/) | Liz Keogh |
