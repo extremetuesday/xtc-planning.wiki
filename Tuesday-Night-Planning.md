@@ -5,7 +5,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2019-05-07 | Ian Bell | [Deconstructing Macho Bulls**t in Software](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzhbkb/) | Rob Moore |
+| 2019-05-07 | ? | [Deconstructing Macho Bulls**t in Software](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzhbkb/) | Rob Moore |
 | 2019-05-21 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzhbcc/) | ? |
 | 2019-06-04 | Edward | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzjbgb/) | ? |
 | 2019-06-18 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzjbxb/) | ? |
