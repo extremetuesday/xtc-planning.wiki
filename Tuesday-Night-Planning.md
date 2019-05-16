@@ -5,11 +5,10 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2019-05-07 | ? | [Deconstructing Macho Bulls**t in Software](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzhbkb/) | Rob Moore |
-| 2019-05-21 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzhbcc/) | ? |
-| 2019-06-04 | Edward | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzjbgb/) | ? |
+| 2019-05-21 | Edward | [XTC: Strategies for Reconciling Perspectives](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzhbcc/) | ? |
+| 2019-06-04 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzjbgb/) | ? |
 | 2019-06-18 | Tom A | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzjbxb/) | ? |
-| 2019-07-02 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzkbdb/) | ? |
+| 2019-07-02 | Edward | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzkbdb/) | ? |
 | 2019-07-16 | Tom A | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzkbvb/) | ? |
 | 2019-08-06 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzlbjb/) | ? |
 | 2019-08-20 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzlbbc/) | ? |
