@@ -16,7 +16,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2019-07-02 | Edward | [Developer resistance to Extreme Programming](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzkbdb/) | Benji |
+| 2019-07-02 | Edward | [Developer resistance to Extreme Programming](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzkbdb/) | Benji Weber |
 | 2019-06-18 | Tom A | [Agile Technical Practices Distilled (book)](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzjbxb/) | Marco Consolaro + coauthors |
 | 2019-06-04 | Ian | [Refucktoring](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzjbgb/) | Mayur Dave |
 | 2019-05-21 | Edward | [XTC: Strategies for Reconciling Perspectives](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzhbcc/) | ? |
