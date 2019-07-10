@@ -5,7 +5,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2019-07-16 | Tom A | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzkbvb/) | ? |
+| 2019-07-16 | Tom A | [Mental Health in Software Development](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzkbvb/) | Alex Wilson |
 | 2019-08-06 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzlbjb/) | ? |
 | 2019-08-20 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzlbbc/) | ? |
 | 2019-09-03 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzmbfb/) | ? |
