@@ -5,7 +5,6 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2019-07-16 | Tom A | [Mental Health in Software Development](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzkbvb/) | Alex Wilson |
 | 2019-08-06 | Tom A | [Dark Agile](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzlbjb/) | Dafydd Rees |
 | 2019-08-20 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzlbbc/) | ? |
 | 2019-09-03 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzmbfb/) | ? |
@@ -16,6 +15,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2019-07-16 | Tom A | [Mental Health in Software Development](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzkbvb/) | Alex Wilson |
 | 2019-07-02 | Edward | [Developer resistance to Extreme Programming](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzkbdb/) | Benji Weber |
 | 2019-06-18 | Tom A | [Agile Technical Practices Distilled (book)](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzjbxb/) | Marco Consolaro + coauthors |
 | 2019-06-04 | Ian | [Refucktoring](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzjbgb/) | Mayur Dave |
