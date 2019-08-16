@@ -5,7 +5,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2019-08-20 | ? | [Retrospectives](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzlbbc/) | Mayur Dave + Douglas Waugh |
+| 2019-08-20 | Jtf | [Retrospectives](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzlbbc/) | Mayur Dave + Douglas Waugh |
 | 2019-09-03 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzmbfb/) | ? |
 | 2019-09-17 | Edward | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzmbwb/) | ? |
 | 2019-10-01 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyznbcb/) | ? |
@@ -25,7 +25,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 | 2019-04-02 | Tom | [The struggle between management and developers over technical debt](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzgbdb/) | Colm O'Connor and Dafydd Rees |
 | 2019-03-19 | Tom | [(none)](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzfbzb/) | (none) |
 | 2019-03-05 | Ian | [Weird things I learned from Cynefin & Wardley Mapping](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzfbhb/) | Liz Keogh |
-| 2019-02-19 | Jeff | [Rethinking the xUnit Model - a case study](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzdbzb/) | Duncan McGregor |
+| 2019-02-19 | Jtf | [Rethinking the xUnit Model - a case study](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzdbzb/) | Duncan McGregor |
 | 2019-02-05 | Ian | [Consumer Driven Contracts](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzdbhb/) | Manoj Kurien, Raul Rodriguez and Robert Moore |
 | 2019-01-22 | ? | [Refactoring Golf](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzcbtb/) | ? |
 | 2019-01-08 | Matt | [test and commit or revert](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzcbcb/) | ? |
