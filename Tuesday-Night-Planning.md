@@ -5,15 +5,15 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2019-08-20 | Jtf | [Retrospectives](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzlbbc/) | Mayur Dave + Douglas Waugh |
-| 2019-09-03 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzmbfb/) | ? |
-| 2019-09-17 | Edward | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzmbwb/) | ? |
+| 2019-09-17 | Edward | [Which XP practices work for you, and why?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzmbwb/) | ? |
 | 2019-10-01 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyznbcb/) | ? |
 
 ## Past Events
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2019-09-03 | Samir | [Effective Incident Analysis](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzmbfb/) | ? |
+| 2019-08-20 | Jtf | [Retrospectives](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzlbbc/) | Mayur Dave + Douglas Waugh |
 | 2019-08-06 | Tom A | [Dark Agile](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzlbjb/) | Dafydd Rees |
 | 2019-07-16 | Tom A | [Mental Health in Software Development](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzkbvb/) | Alex Wilson |
 | 2019-07-02 | Edward | [Developer resistance to Extreme Programming](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzkbdb/) | Benji Weber |
