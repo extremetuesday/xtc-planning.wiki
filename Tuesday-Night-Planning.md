@@ -7,6 +7,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 |------------|------|-------|---------------------|
 | 2019-09-17 | Tom A | [Which XP practices work for you, and why?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzmbwb/) | Immo |
 | 2019-10-01 | ? | ["a workshop on estimating ... a test run with an audience more knowledgeable"](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyznbcb/) | Joseph Perline |
+| 2019-12-03 | ? | Open Space and Extreme Programming | Ron Quartel |
 
 ## Past Events
 
