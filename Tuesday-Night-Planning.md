@@ -6,10 +6,10 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
 | 2019-12-17 | Tom A | [Testing Microservices](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzqbwb/) | Tom A |
-| 2020-01-07 | ? | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybccbkb/) | ? |
-| 2020-01-21 | ? | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybccbcc/) | ? |
-| 2020-02-04 | ? | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcdbgb/) | ? |
-| 2020-02-18 | ? | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcdbxb/) | ? |
+| 2020-01-07 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybccbkb/) | ? |
+| 2020-01-21 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybccbcc/) | ? |
+| 2020-02-04 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcdbgb/) | ? |
+| 2020-02-18 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcdbxb/) | ? |
 
 
 ## Past Events
