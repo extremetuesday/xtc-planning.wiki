@@ -5,14 +5,15 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2019-09-17 | Tom A | [Which XP practices work for you, and why?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzmbwb/) | Immo |
-| 2019-10-01 | ? | ["a workshop on estimating ... a test run with an audience more knowledgeable"](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyznbcb/) | Joseph Perline |
-| 2019-12-03 | ? | Open Space and Extreme Programming | Ron Quartel |
+| ... | ... | ... | ... |
 
 ## Past Events
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2019-12-03 | ? | Open Discussion | Edward |
+| 2019-10-01 | ? | ["a workshop on estimating ... a test run with an audience more knowledgeable"](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyznbcb/) | Joseph Perline |
+| 2019-09-17 | Tom A | [Which XP practices work for you, and why?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzmbwb/) | Immo |
 | 2019-09-03 | Samir | [Effective Incident Analysis](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzmbfb/) | ? |
 | 2019-08-20 | Jtf | [Retrospectives](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzlbbc/) | Mayur Dave + Douglas Waugh |
 | 2019-08-06 | Tom A | [Dark Agile](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyzlbjb/) | Dafydd Rees |
