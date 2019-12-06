@@ -7,9 +7,14 @@ This list is somewhat approximate, but includes the currently active organisers.
 * Jeffrey Fredrick
 * Liz Keogh
 * Lynne Johnson
-* Matt Davidson
 * Nader Talai
 * Robert Chatley
-* Samir Talwar
 * Steve Freeman
 * Tom Anderson
+* Tom Renner
+* Tom Johnson
+
+Alumni:
+
+* Matt Davidson (moved to South Africa)
+* Samir Talwar (moved to Zurich)
