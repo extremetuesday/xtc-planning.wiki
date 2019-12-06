@@ -5,14 +5,15 @@ This list is somewhat approximate, but includes the currently active organisers.
 * Edward Yue Shung Wong
 * Ian Bell
 * Jeffrey Fredrick
+* Jocelyn Facchini
 * Liz Keogh
 * Lynne Johnson
 * Nader Talai
 * Robert Chatley
 * Steve Freeman
 * Tom Anderson
-* Tom Renner
 * Tom Johnson
+* Tom Renner
 
 Alumni:
 
