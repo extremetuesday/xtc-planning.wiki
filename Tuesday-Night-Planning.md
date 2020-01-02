@@ -7,7 +7,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 |------------|------|-------|---------------------|
 | 2020-01-07 | Edward | [Testing Shapes - Pyramids vs Henges](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybccbkb/) | Edward |
 | 2020-01-21 | Tom J | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybccbcc/) | ? |
-| 2020-02-04 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcdbgb/) | ? |
+| 2020-02-04 | Tom R | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcdbgb/) | ? |
 | 2020-02-18 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcdbxb/) | ? |
 
 
