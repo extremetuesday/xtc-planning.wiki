@@ -5,7 +5,6 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2020-01-07 | Edward | [Testing Shapes - Pyramids vs Henges](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybccbkb/) | Edward |
 | 2020-01-21 | Tom J | [Agile at scale generative principles](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybccbcc/) | Giovanni Asproni/Luca Minudel |
 | 2020-02-04 | Tom R | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcdbgb/) | ? |
 | 2020-02-18 | Jocelyn | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcdbxb/) | ? |
@@ -15,6 +14,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2020-01-07 | Edward | [Testing Shapes - Pyramids vs Henges](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybccbkb/) | Edward |
 | 2019-12-17 | Tom A | [Testing Microservices](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqyzqbwb/) | Tom A |
 | 2019-12-03 | Edward | Open Discussion | Edward |
 | 2019-10-01 | ? | ["a workshop on estimating ... a test run with an audience more knowledgeable"](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqyznbcb/) | Joseph Perline |
