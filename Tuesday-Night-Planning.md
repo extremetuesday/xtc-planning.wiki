@@ -6,7 +6,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
 | 2020-01-21 | Tom J | [Agile at scale generative principles](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybccbcc/) | Giovanni Asproni/Luca Minudel |
-| 2020-02-04 | Tom R | [Shape Up. Are Basecamp onto something or is this the same old shit?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcdbgb/) | ? |
+| 2020-02-04 | Tom R | [Shape Up. Are Basecamp onto something or is this the same old shit?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcdbgb/) | Thomas Ankcorn |
 | 2020-02-18 | Jocelyn | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcdbxb/) | ? |
 | 2020-03-03 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcfbfb/) | ? |
 
