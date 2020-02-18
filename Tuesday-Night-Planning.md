@@ -5,7 +5,6 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2020-02-18 | Jocelyn | [Optimising teams for learning](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcdbxb/) | Edward |
 | 2020-03-03 | Edward | [Evolving the Kanban board to include architecture diagrams + tasks](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcfbfb/) | Leon Hewitt |
 | 2020-03-17 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcfbwb/) | ? |
 | 2020-04-07 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcgbkb/) | ? |
@@ -19,6 +18,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2020-02-18 | Jocelyn | [Optimising teams for learning](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcdbxb/) | Edward |
 | 2020-02-04 | Tom R | [Shape Up. Are Basecamp onto something or is this the same old shit?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcdbgb/) | Thomas Ankcorn |
 | 2020-01-21 | Tom J | [Agile at scale generative principles](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybccbcc/) | Giovanni Asproni/Luca Minudel |
 | 2020-01-07 | Edward | [Testing Shapes - Pyramids vs Henges](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybccbkb/) | Edward |
