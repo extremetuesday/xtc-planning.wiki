@@ -6,7 +6,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
 | 2020-03-03 | Edward | [Evolving the Kanban board to include architecture diagrams + tasks](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcfbfb/) | Leon Hewitt |
-| 2020-03-17 | ? | [Data Context Interaction (DCI)](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcfbwb/) | Keith |
+| 2020-03-17 | ? | [Data Context Interaction architecture (DCI)](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcfbwb/) | Keith |
 | 2020-04-07 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcgbkb/) | ? |
 | 2020-04-21 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcgbcc/) | ? |
 | 2020-05-05 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybchbhb/) | ? |
