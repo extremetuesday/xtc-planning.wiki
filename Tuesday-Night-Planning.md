@@ -10,7 +10,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 | 2020-04-07 | Tom A | [Evolving The Kanban Board](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcgbkb/) | Leon Hewitt |
 | 2020-04-21 | Tom J | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcgbcc/) | ? |
 | 2020-05-05 | Tom J | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybchbhb/) | ? |
-| 2020-05-19 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybchbzb/) | ? |
+| 2020-05-19 | Jocelyn | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybchbzb/) | ? |
 | 2020-06-02 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcjbdb/) | ? |
 | 2020-06-16 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcjbvb/) | ? |
 
