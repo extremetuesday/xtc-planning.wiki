@@ -5,10 +5,10 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2020-05-05 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybchbhb/) | ? |
-| 2020-05-19 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybchbzb/) | ? |
-| 2020-06-02 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcjbdb/) | ? |
-| 2020-06-16 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcjbvb/) | ? |
+| 2020-10-20 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcnbbc/) | ? |
+| 2020-11-03 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrybcpbfb/) | ? |
+| 2020-11-17 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcpbwb/) | ? |
+| 2020-12-01 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrybcqbcb/) | ? |
 
 ## Past Events
 
