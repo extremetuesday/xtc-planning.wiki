@@ -5,8 +5,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2020-10-20 | Mayur | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcnbbc/) | ? |
-| 2020-11-03 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrybcpbfb/) | ? |
+| 2020-11-03 | Tom R | [Organisation Psychology (TBC)](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrybcpbfb/) | Bob Marshall |
 | 2020-11-17 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcpbwb/) | ? |
 | 2020-12-01 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrybcqbcb/) | ? |
 
@@ -14,6 +13,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2020-10-20 | Mayur | [Alternatives to DevOps](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcnbbc/) | Rachael (cancelled) |
 | 2020-04-21 | Tom J | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcgbcc/) | ? |
 | 2020-04-07 | Tom A | [Evolving The Kanban Board](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcgbkb/) | Leon Hewitt |
 | 2020-03-17 | Tom R | [Data Context Interaction architecture (DCI)](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcfbwb/) | Keith |
