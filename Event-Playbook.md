@@ -18,6 +18,12 @@ These are guidelines and suggestions to help an XTC event host prepare and run t
     * Determine if the topic proposer needs any extra materials, or if they need a specific room layout
       * If you need to contact the City Pride, email Luigi Stancanelli; his email is firstname.lastname at GMail
       * The City Pride has a television that we have borrowed in the past
+  * For Virtual Meetups
+    * Determine if the topic proposer wants to use Meethub.io for "breakout rooms"
+    * Go to https://meet.google.com/ and create a meeting. Add the meeting link to the Meetup event.
+    * This meeting link will be persistent and you will own the meeting.
+    * Doing this before the meeting is important, as you can't edit the Meetup after it starts.
+
 * **Less than 1 week before the event**:
   * Promote the event
     * Meetup
