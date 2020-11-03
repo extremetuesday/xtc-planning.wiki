@@ -5,7 +5,6 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2020-11-03 | Tom R | [Organisation Psycho/Therapy](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrybcpbfb/) | Bob Marshall |
 | 2020-11-17 | ? | [Seeing the Organisation](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcpbwb/) | Andy Parker |
 | 2020-12-01 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrybcqbcb/) | ? |
 
@@ -13,6 +12,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2020-11-03 | Tom R | [Organisation Psycho/Therapy](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrybcpbfb/) | Bob Marshall |
 | 2020-10-20 | Mayur | [Alternatives to DevOps](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcnbbc/) | Rachael (cancelled) |
 | 2020-04-21 | Tom J | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcgbcc/) | ? |
 | 2020-04-07 | Tom A | [Evolving The Kanban Board](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcgbkb/) | Leon Hewitt |
