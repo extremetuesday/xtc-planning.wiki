@@ -13,10 +13,11 @@ These are guidelines and suggestions to help an XTC event host prepare and run t
 * **At least 10 days before the event**:
   * **This is important**. Meetup will automatically notify members 6 days before the event. The event details need to be finalised before this happens.
   * Request a topic description of a paragraph or two (and an optional picture) from the proposer
-  * Determine if the topic proposer needs any extra materials, or if they need a specific room layout
-    * If you need to contact the City Pride, email Luigi Stancanelli; his email is firstname.lastname at GMail
-    * The City Pride has a television that we have borrowed in the past
   * Add the meetup description to the Meetup event
+  * For in-person Meetups at City Pride
+    * Determine if the topic proposer needs any extra materials, or if they need a specific room layout
+      * If you need to contact the City Pride, email Luigi Stancanelli; his email is firstname.lastname at GMail
+      * The City Pride has a television that we have borrowed in the past
 * **Less than 1 week before the event**:
   * Promote the event
     * Meetup
