@@ -7,6 +7,8 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 |------------|------|-------|---------------------|
 | 2020-11-17 | ? | [Seeing the Organisation](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcpbwb/) | Andy Parker |
 | 2020-12-01 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrybcqbcb/) | ? |
+| 2020-12-15 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcqbtb/) | ? |
+| 2021-01-05 | ? | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrycccbhb/) | ? |
 
 ## Past Events
 
