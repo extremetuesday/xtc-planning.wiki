@@ -5,7 +5,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2020-12-15 | TomA | [Dynamic Reteaming](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcqbtb/) | ? |
+| 2020-12-15 | TomA | [Dynamic Reteaming](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcqbtb/) | Rachel |
 | 2021-01-05 | Edward | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrycccbhb/) | ? |
 
 ## Past Events
