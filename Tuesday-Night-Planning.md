@@ -5,13 +5,13 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2020-12-15 | TomA | [Dynamic Reteaming](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcqbtb/) | Rachel |
 | 2021-01-05 | Edward | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrycccbhb/) | ? |
 
 ## Past Events
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2020-12-15 | TomA | [Dynamic Reteaming](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcqbtb/) | Rachel |
 | 2020-12-01 | Edward | [Team Topologies](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrybcqbcb/) | Amanda |
 | 2020-11-17 | Tom R | [Seeing the Organisation](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcpbwb/) | Andy Parker |
 | 2020-11-03 | Tom R | [Organisation Psycho/Therapy](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrybcpbfb/) | Bob Marshall |
