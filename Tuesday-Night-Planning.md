@@ -6,6 +6,10 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
 | 2021-01-05 | Edward | [The Low Status Of Software Developers](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrycccbhb/) | Dayfdd |
+| 2021-01-19 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrycccbzb/) | ? |
+| 2021-02-02 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/xhgncsyccdbdb/) | ? |
+| 2021-02-16 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccdbvb/) | ? |
+
 
 ## Past Events
 
