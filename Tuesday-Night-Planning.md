@@ -5,9 +5,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2021-01-05 | Edward | [The Low Status Of Software Developers](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrycccbhb/) | Dayfdd |
-| 2021-01-19 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrycccbzb/) | ? |
-| 2021-02-02 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/xhgncsyccdbdb/) | ? |
+| 2021-02-02 | ? | [(deliberate practice, exact title TBC)](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/xhgncsyccdbdb/) | Steve Kuo @kataculture |
 | 2021-02-16 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccdbvb/) | ? |
 
 
@@ -15,6 +13,8 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2021-01-19 | TomA | [Fluid Scaling Technology](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrycccbzb/) | Ron Quartel |
+| 2021-01-05 | Edward | [The Low Status Of Software Developers](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrycccbhb/) | Dayfdd |
 | 2020-12-15 | TomA | [Dynamic Reteaming](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcqbtb/) | Rachel |
 | 2020-12-01 | Edward | [Team Topologies](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrybcqbcb/) | Amanda |
 | 2020-11-17 | Tom R | [Seeing the Organisation](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcpbwb/) | Andy Parker |
