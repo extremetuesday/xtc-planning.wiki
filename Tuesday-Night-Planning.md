@@ -5,7 +5,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2021-02-02 | ? | [(deliberate practice, exact title TBC)](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/xhgncsyccdbdb/) | Steve Kuo @kataculture |
+| 2021-02-02 | ? | [Practice made perfect - cognitive challenges to continuously improve your craft](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/xhgncsyccdbdb/) | Steve Kuo @kataculture |
 | 2021-02-16 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccdbvb/) | ? |
 
 
