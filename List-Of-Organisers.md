@@ -8,6 +8,7 @@ This list is somewhat approximate, but includes the currently active organisers.
 * Jocelyn Facchini
 * Liz Keogh
 * Lynne Johnson
+* Mayur Dave
 * Nader Talai
 * Robert Chatley
 * Steve Freeman
