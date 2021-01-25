@@ -22,7 +22,6 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 | 2020-10-20 | Mayur | [Alternatives to DevOps](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcnbbc/) | Rachael (cancelled) |
 | 2020-10-06 | Edward | [XTC: Remote XP In Practice](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcnbjb/)
 | | | *pandemic interregnum* | |
-| 2020-04-21 | Tom J | [TDB](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcgbcc/) | ? |
 | 2020-04-07 | Tom A | [Evolving The Kanban Board](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcgbkb/) | Leon Hewitt |
 | 2020-03-17 | Tom R | [Data Context Interaction architecture (DCI)](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcfbwb/) | Keith |
 | 2020-03-03 | Edward | [Servirtium](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcfbfb/) | Paul Hammant |
