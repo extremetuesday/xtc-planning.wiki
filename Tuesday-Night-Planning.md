@@ -5,14 +5,14 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2021-02-02 | ? | [Practice made perfect - cognitive challenges to continuously improve your craft](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/xhgncsyccdbdb/) | Steve Kuo @kataculture |
-| 2021-02-16 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccdbvb/) | ? |
+| 2021-02-16 | TomA | [Naming](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccdbvb/) | Rachel |
 
 
 ## Past Events
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2021-02-02 | ? | [Practice made perfect - cognitive challenges to continuously improve your craft](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/xhgncsyccdbdb/) | Steve Kuo @kataculture |
 | 2021-01-19 | TomA | [Fluid Scaling Technology](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrycccbzb/) | Ron Quartel |
 | 2021-01-05 | Edward | [The Low Status Of Software Developers](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrycccbhb/) | Dayfdd |
 | 2020-12-15 | TomA | [Dynamic Reteaming](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcqbtb/) | Rachel |
