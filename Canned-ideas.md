@@ -6,4 +6,4 @@ How about:
 * Pairing - best practices for communication
 * Mockist vs state-based testing (h/t Phil Nash)
 * Hiring and interviewing developers (actually doing this 2021-03-06, but is evergreen!)
-* Is software engineering an engineering discipline? (h/t Ivett Ördög)
+* Is software engineering an engineering discipline? Should it be, how can it be, etc. (h/t Ivett Ördög)
