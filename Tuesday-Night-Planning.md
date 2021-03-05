@@ -5,9 +5,9 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2021-03-16 | TomR | [Recruiting Developers](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccfbvb/) | Claus Polanka |
-| 2021-04-06 | | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/jwmsfsyccgbjb/) | |
-| 2021-04-20 | | [Metaphors We Code By](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccgbbc/) | Kevlin Henney |
+| 2021-03-16 | Tom R | [Recruiting Developers](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccfbvb/) | Claus Polanka |
+| 2021-04-06 | Mayur | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/jwmsfsyccgbjb/) | |
+| 2021-04-20 | Ian | [Metaphors We Code By](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccgbbc/) | Kevlin Henney |
 | 2021-05-04 | | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/jwmsfsycchbgb/) | |
 
 | Date       | Host | Topic | Facilitator/Speaker |
