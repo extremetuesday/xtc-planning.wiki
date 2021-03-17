@@ -9,6 +9,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 | 2021-04-06 | Mayur | [Agile principles as humane principles](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/jwmsfsyccgbjb/) | Tom Johnson |
 | 2021-04-20 | Ian | [Metaphors We Code By](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccgbbc/) | Kevlin Henney |
 | 2021-05-04 | Edward | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/jwmsfsycchbgb/) | |
+| 2021-05-18 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrycchbxb/) | |
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
