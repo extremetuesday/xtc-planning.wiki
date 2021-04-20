@@ -5,14 +5,14 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2021-03-16 | Tom R | [Recruiting Developers](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccfbvb/) | Claus Polanka |
-| 2021-04-06 | Mayur | [Agile principles as humane principles](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/jwmsfsyccgbjb/) | Tom Johnson |
-| 2021-04-20 | Ian | [Metaphors We Code By](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccgbbc/) | Kevlin Henney |
-| 2021-05-04 | Edward | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/jwmsfsycchbgb/) | |
+| 2021-05-04 | Edward | [Organisation Learning](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/jwmsfsycchbgb/) | |
 | 2021-05-18 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrycchbxb/) | |
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2021-04-20 | Edward | [Metaphors We Code By](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccgbbc/) | Kevlin Henney |
+| 2021-04-06 | Mayur | [Agile principles as humane principles](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/jwmsfsyccgbjb/) | Tom Johnson |
+| 2021-03-16 | Tom R | [Recruiting Developers](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccfbvb/) | Claus Polanka |
 | 2021-03-02 | TomA | [Is SOLID outdated?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/xhgncsyccfbdb/) | Phil Nash |
 | 2021-02-16 | TomA | [Naming](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccdbvb/) | Rachel |
 | 2021-02-02 | ? | [Practice made perfect - cognitive challenges to continuously improve your craft](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/xhgncsyccdbdb/) | Steve Kuo @kataculture |
