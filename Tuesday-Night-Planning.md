@@ -5,10 +5,10 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2021-05-04 | Edward | [Empirical Technology Choices](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/jwmsfsycchbgb/) | Ivett |
-| 2021-05-18 | TBD | [Organisation Learning](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrycchbxb/) | |
-| 2021-06-01 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccjbcb/) | |
-| 2021-06-15 | TBD | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccjbtb/) | |
+| 2021-05-04 | Edward | [Empirical Technology Choices](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/jwmsfsycchbgb/) | Ivett (?) |
+| 2021-05-18 | TomA | [Organisation Learning](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrycchbxb/) | Ivett |
+| 2021-06-01 | Mayur | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccjbcb/) | |
+| 2021-06-15 | Tom J | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccjbtb/) | |
 
 
 
