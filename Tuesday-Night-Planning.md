@@ -5,14 +5,14 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2021-05-18 | TomA | [Organisation Learning](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrycchbxb/) | Ivett |
-| 2021-06-01 | Mayur | [Test design and organisation](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccjbcb/) | Nitish |
-| 2021-06-15 | Tom J | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccjbtb/) | |
+| 2021-06-15 | Tom J | [Reinventing collaboration](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccjbtb/) | Ivett / Mayur |
 
 
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2021-06-01 | Mayur | [Test design and organisation](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccjbcb/) | Nitish |
+| 2021-05-18 | TomA | [Organisation Learning](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrycchbxb/) | Ivett |
 | 2021-05-04 | Edward | [Empirical Technology Choices](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/jwmsfsycchbgb/) | Grzegorz |
 | 2021-04-20 | Edward | [Metaphors We Code By](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccgbbc/) | Kevlin Henney |
 | 2021-04-06 | Mayur | [Agile principles as humane principles](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/jwmsfsyccgbjb/) | Tom Johnson |
