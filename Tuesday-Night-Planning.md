@@ -5,12 +5,16 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2021-06-15 | Tom J | [Reinventing collaboration](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccjbtb/) | Ivett / Mayur |
+| 2021-07-06 | Edward | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsycckbjb/) | ? |
+| 2021-07-20 | ? | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsycckbbc/) | ? |
+| 2021-08-03 | ? | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsycclbfb/) | ? |
+| 2021-08-17 | ? | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsycclbwb/) | ? |
 
 
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2021-06-15 | Tom J | [Reinventing collaboration](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccjbtb/) | Ivett / Mayur |
 | 2021-06-01 | Mayur | [Test design and organisation](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccjbcb/) | Nitish |
 | 2021-05-18 | TomA | [Organisation Learning](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrycchbxb/) | Ivett |
 | 2021-05-04 | Edward | [Empirical Technology Choices](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/jwmsfsycchbgb/) | Grzegorz |
