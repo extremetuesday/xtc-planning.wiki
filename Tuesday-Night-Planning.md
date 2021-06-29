@@ -5,8 +5,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2021-07-06 | Edward | [Async Code Reviews Are Killing Your Company's Throughput
-](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsycckbjb/) | Dragan Stepanović |
+| 2021-07-06 | Edward | [Async Code Reviews Are Killing Your Company's Throughput](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsycckbjb/) | Dragan Stepanović |
 | 2021-07-20 | Tom J | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsycckbbc/) | ? |
 | 2021-08-03 | ? | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsycclbfb/) | ? |
 | 2021-08-17 | ? | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsycclbwb/) | ? |
