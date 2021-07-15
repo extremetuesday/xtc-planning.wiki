@@ -8,7 +8,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 | 2021-07-20 | Tom J | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsycckbbc/) | ? |
 | 2021-08-03 | ? | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsycclbfb/) | ? |
 | 2021-08-17 | ? | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsycclbwb/) | ? |
-| 2021-09-07 | ? | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccmbkb/) | ? |
+| 2021-09-07 | Edward | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccmbkb/) | ? |
 
 
 | Date       | Host | Topic | Facilitator/Speaker |
