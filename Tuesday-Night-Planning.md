@@ -5,7 +5,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2021-09-07 | Edward | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccmbkb/) | ? |
+| 2021-09-07 | Edward | [Deliver value early and often in practice a.k.a. Lean Poker Express](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccmbkb/) | Ivett |
 | 2021-09-21 | ? | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccmbcc/) | ? |
 | 2021-10-05 | ? | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccnbhb/) | ? |
 
