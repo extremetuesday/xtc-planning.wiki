@@ -5,12 +5,14 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2021-08-17 | Tom J | [Refactoring golf: the return of the strokes](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsycclbwb/) | Mayur |
 | 2021-09-07 | Edward | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccmbkb/) | ? |
+| 2021-09-21 | ? | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccmbcc/) | ? |
+| 2021-10-05 | ? | [?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccnbhb/) | ? |
 
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2021-08-17 | Tom J | [Refactoring golf: the return of the strokes](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsycclbwb/) | Mayur |
 | 2021-08-03 | Tom A | [Measuring the productivity of software engineers](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsycclbfb/) | Ivett |
 | 2021-07-20 | Tom J | [Deployments with Feature Flags to the Cloud](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsycckbbc/) | Evan T |
 | 2021-07-06 | Edward | [Async Code Reviews Are Killing Your Company's Throughput](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsycckbjb/) | Dragan Stepanović |
