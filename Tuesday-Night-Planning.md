@@ -6,34 +6,34 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
 | 2021-10-05 | Edward | [Hybrid Theory - Mixing Remote & In Person Working](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccnbhb/) | ? |
-| 2021-10-05 | ? | [(better understanding your users)](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccnbzb/) | Jagan Nice |
+| 2021-10-05 🎦 | ? | [(better understanding your users)](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccnbzb/) | Jagan Nice |
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2021-09-21 | Tom A | [Shipping the elephant, slice by slice](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccmbcc/) | Ivett |
-| 2021-09-07 | Edward | [Deliver value early and often in practice a.k.a. Lean Poker Express](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccmbkb/) | Ivett |
-| 2021-08-17 | Tom J | [Refactoring golf: the return of the strokes](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsycclbwb/) | Mayur |
-| 2021-08-03 | Tom A | [Measuring the productivity of software engineers](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsycclbfb/) | Ivett |
-| 2021-07-20 | Tom J | [Deployments with Feature Flags to the Cloud](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsycckbbc/) | Evan T |
-| 2021-07-06 | Edward | [Async Code Reviews Are Killing Your Company's Throughput](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsycckbjb/) | Dragan Stepanović |
-| 2021-06-15 | Tom J | [Reinventing collaboration](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccjbtb/) | Ivett / Mayur |
-| 2021-06-01 | Mayur | [Test design and organisation](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccjbcb/) | Nitish |
-| 2021-05-18 | TomA | [Organisation Learning](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrycchbxb/) | Ivett |
-| 2021-05-04 | Edward | [Empirical Technology Choices](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/jwmsfsycchbgb/) | Grzegorz |
-| 2021-04-20 | Edward | [Metaphors We Code By](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccgbbc/) | Kevlin Henney |
-| 2021-04-06 | Mayur | [Agile principles as humane principles](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/jwmsfsyccgbjb/) | Tom Johnson |
-| 2021-03-16 | Tom R | [Recruiting Developers](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccfbvb/) | Claus Polanka |
-| 2021-03-02 | TomA | [Is SOLID outdated?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/xhgncsyccfbdb/) | Phil Nash |
-| 2021-02-16 | TomA | [Naming](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccdbvb/) | Rachel |
-| 2021-02-02 | ? | [Practice made perfect - cognitive challenges to continuously improve your craft](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/xhgncsyccdbdb/) | Steve Kuo @kataculture |
-| 2021-01-19 | TomA | [Fluid Scaling Technology](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrycccbzb/) | Ron Quartel |
-| 2021-01-05 | Edward | [The Low Status Of Software Developers](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrycccbhb/) | Dayfdd |
-| 2020-12-15 | TomA | [Dynamic Reteaming](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcqbtb/) | Rachel |
-| 2020-12-01 | Edward | [Team Topologies](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrybcqbcb/) | Amanda |
-| 2020-11-17 | Tom R | [Seeing the Organisation](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcpbwb/) | Andy Parker |
-| 2020-11-03 | Tom R | [Organisation Psycho/Therapy](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrybcpbfb/) | Bob Marshall |
-| 2020-10-20 | Mayur | [Alternatives to DevOps](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcnbbc/) | Rachael (cancelled) |
-| 2020-10-06 | Edward | [XTC: Remote XP In Practice](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcnbjb/)
+| 2021-09-21 🎦 | Tom A | [Shipping the elephant, slice by slice](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccmbcc/) | Ivett |
+| 2021-09-07 🎦 | Edward | [Deliver value early and often in practice a.k.a. Lean Poker Express](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccmbkb/) | Ivett |
+| 2021-08-17 🎦 | Tom J | [Refactoring golf: the return of the strokes](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsycclbwb/) | Mayur |
+| 2021-08-03 🎦 | Tom A | [Measuring the productivity of software engineers](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsycclbfb/) | Ivett |
+| 2021-07-20 🎦 | Tom J | [Deployments with Feature Flags to the Cloud](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsycckbbc/) | Evan T |
+| 2021-07-06 🎦 | Edward | [Async Code Reviews Are Killing Your Company's Throughput](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsycckbjb/) | Dragan Stepanović |
+| 2021-06-15 🎦 | Tom J | [Reinventing collaboration](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccjbtb/) | Ivett / Mayur |
+| 2021-06-01 🎦 | Mayur | [Test design and organisation](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccjbcb/) | Nitish |
+| 2021-05-18 🎦 | TomA | [Organisation Learning](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrycchbxb/) | Ivett |
+| 2021-05-04 🎦 | Edward | [Empirical Technology Choices](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/jwmsfsycchbgb/) | Grzegorz |
+| 2021-04-20 🎦 | Edward | [Metaphors We Code By](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccgbbc/) | Kevlin Henney |
+| 2021-04-06 🎦 | Mayur | [Agile principles as humane principles](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/jwmsfsyccgbjb/) | Tom Johnson |
+| 2021-03-16 🎦 | Tom R | [Recruiting Developers](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccfbvb/) | Claus Polanka |
+| 2021-03-02 🎦 | TomA | [Is SOLID outdated?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/xhgncsyccfbdb/) | Phil Nash |
+| 2021-02-16 🎦 | TomA | [Naming](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzryccdbvb/) | Rachel |
+| 2021-02-02 🎦 | ? | [Practice made perfect - cognitive challenges to continuously improve your craft](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/xhgncsyccdbdb/) | Steve Kuo @kataculture |
+| 2021-01-19 🎦 | TomA | [Fluid Scaling Technology](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrycccbzb/) | Ron Quartel |
+| 2021-01-05 🎦 | Edward | [The Low Status Of Software Developers](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrycccbhb/) | Dayfdd |
+| 2020-12-15 🎦 | TomA | [Dynamic Reteaming](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcqbtb/) | Rachel |
+| 2020-12-01 🎦 | Edward | [Team Topologies](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrybcqbcb/) | Amanda |
+| 2020-11-17 🎦 | Tom R | [Seeing the Organisation](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcpbwb/) | Andy Parker |
+| 2020-11-03 🎦 | Tom R | [Organisation Psycho/Therapy](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/mxnmzrybcpbfb/) | Bob Marshall |
+| 2020-10-20 🎦 | Mayur | [Alternatives to DevOps](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/vwnmzrybcnbbc/) | Rachael (cancelled) |
+| 2020-10-06 🎦 | Edward | [XTC: Remote XP In Practice](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcnbjb/)
 | | | *pandemic interregnum* | |
 | 2020-04-07 | Tom A | [Evolving The Kanban Board](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/wcwwmqybcgbkb/) | Leon Hewitt |
 | 2020-03-17 | Tom R | [Data Context Interaction architecture (DCI)](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ncwwmqybcfbwb/) | Keith |
