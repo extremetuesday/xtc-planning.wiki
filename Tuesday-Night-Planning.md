@@ -6,7 +6,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
 | 2021-10-05 | Edward | [Hybrid Theory - Mixing Remote & In Person Working](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccnbhb/) | ? |
-| 2021-10-05 🎦 | ? | [(better understanding your users)](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccnbzb/) | Jagan Nice |
+| 2021-10-19 🎦 | ? | [Example mapping - a collaborative technique to explore user requirement](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccnbzb/) | Jagandeep "Jagan Nice" Singh |
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
