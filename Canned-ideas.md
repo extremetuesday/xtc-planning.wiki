@@ -2,6 +2,7 @@ Sometimes there aren't many ideas proposed at the end of a session. Perhaps it w
 
 How about:
 
+* Yes and... Improv & Sofware (Duncan / Liz Keogh)
 * Use and abuse of checklists in development
 * Pairing - best practices for communication
 * Mockist vs state-based testing (h/t Phil Nash)
