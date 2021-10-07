@@ -3,6 +3,8 @@ Sometimes there aren't many ideas proposed at the end of a session. Perhaps it w
 How about:
 
 * Yes and... Improv & Sofware (Duncan / Liz Keogh)
+* Accessibility in XtC & Software (@AntonyMarcano / Edward)
+  * City Pride being up the stairs isn't very accessible! What could we do about this? Is XtC Virtual enough to cater for that?
 * Use and abuse of checklists in development
 * Pairing - best practices for communication
 * Mockist vs state-based testing (h/t Phil Nash)
