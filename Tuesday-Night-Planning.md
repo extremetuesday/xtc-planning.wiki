@@ -5,11 +5,12 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2021-10-05 | Edward | [Hybrid Theory - Mixing Remote & In Person Working](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccnbhb/) | ? |
-| 2021-10-19 🎦 | ? | [Example mapping - a collaborative technique to explore user requirements](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccnbzb/) | Jagandeep "Jagan Nice" Singh |
+| 2021-10-19 🎦 | Edward | [Example mapping - a collaborative technique to explore user requirements](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccnbzb/) | Jagandeep "Jagan Nice" Singh |
+| 2021-11-02 | ? | [Interviewing interns](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccpbdb/) | TomA |
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2021-10-05 | Edward | [Hybrid Theory - Mixing Remote & In Person Working](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccnbhb/) | ? |
 | 2021-09-21 🎦 | Tom A | [Shipping the elephant, slice by slice](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccmbcc/) | Ivett |
 | 2021-09-07 🎦 | Edward | [Deliver value early and often in practice a.k.a. Lean Poker Express](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccmbkb/) | Ivett |
 | 2021-08-17 🎦 | Tom J | [Refactoring golf: the return of the strokes](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsycclbwb/) | Mayur |
