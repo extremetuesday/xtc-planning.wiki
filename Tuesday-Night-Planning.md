@@ -6,7 +6,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
 | 2021-11-02 | Edward | [Interviewing Interns and Judging Juniors](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccpbdb/) | TomA |
-| 2021-11-16 | ? | [TBC - "Software Estimation Without Guessing" AMA](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccpbvb/) | George Dinwiddie |
+| 2021-11-16 | ? | ["Software Estimation Without Guessing" AMA](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccpbvb/) | George Dinwiddie |
 | 2021-12-07 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccqbkb/) | ? |
 | 2021-12-21 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/sknjqsyccqbcc/) | ? |
 
