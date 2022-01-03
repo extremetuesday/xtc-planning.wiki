@@ -5,7 +5,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2022-01-18 | TomA | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/sknjqsydccbxb/) | ? |
+| 2022-01-18 | TomA | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/sknjqsydccbxb/) | Jason Ayers/"Software Archeology? How to approach the Marie Celeste of software systems" |
 | 2021-02-01 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qmswqsydcdbcb/) | ? |
 | 2021-02-15 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/sknjqsydcdbtb/) | ? |
 | 2021-03-01 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qmswqsydcfbcb/) | ? |
