@@ -5,13 +5,15 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2021-11-02 | Edward | [Interviewing Interns and Judging Juniors](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccpbdb/) | TomA |
-| 2021-11-16 | ? | ["Software Estimation Without Guessing" AMA](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccpbvb/) | George Dinwiddie |
-| 2021-12-07 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccqbkb/) | ? |
-| 2021-12-21 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/sknjqsyccqbcc/) | ? |
+| 2022-01-18 | TomA | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/sknjqsydccbxb/) | ? |
+| 2021-02-01 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qmswqsydcdbcb/) | ? |
+| 2021-02-15 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/sknjqsydcdbtb/) | ? |
+| 2021-03-01 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qmswqsydcfbcb/) | ? |
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2021-11-16 | Edward | ["Software Estimation Without Guessing" AMA](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccpbvb/) | George Dinwiddie |
+| 2021-11-02 | Edward | [Interviewing Interns and Judging Juniors](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccpbdb/) | TomA |
 | 2021-10-19 🎦 | Edward | [Example mapping - a collaborative technique to explore user requirements](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccnbzb/) | Jagandeep "Jagan Nice" Singh |
 | 2021-10-05 | Edward | [Hybrid Theory - Mixing Remote & In Person Working](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccnbhb/) | ? |
 | 2021-09-21 🎦 | Tom A | [Shipping the elephant, slice by slice](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccmbcc/) | Ivett |
