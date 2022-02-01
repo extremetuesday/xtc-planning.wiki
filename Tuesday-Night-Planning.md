@@ -5,18 +5,18 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2022-02-01 🎦 | Edward | [Software Archeology? How to approach the Marie Celeste of software systems](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qmswqsydcdbcb/) | Jason Ayers |
-| 2022-02-15 🎦? | Mayur | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/fsgqrsydcdbtb/) | ? |
-| 2022-03-01 🎦? | TomJ | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qmswqsydcfbcb/) | ? |
+| 2022-02-01 | Edward | [Software Archeology? How to approach the Marie Celeste of software systems](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qmswqsydcdbcb/) | Jason Ayers |
+| 2022-02-15 | Mayur | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/fsgqrsydcdbtb/) | ? |
+| 2022-03-01 | TomJ | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qmswqsydcfbcb/) | ? |
 | 2022-03-15 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/sknjqsydcfbtb/) | ? |
 | 2022-04-05 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qmswqsydcgbhb/) | ? |
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2022-01-18 🎦 | TomA | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/sknjqsydccbxb/) | ? |
-| 2021-11-16 🎦 | Edward | ["Software Estimation Without Guessing" AMA](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccpbvb/) | George Dinwiddie |
+| 2022-01-18 | TomA | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/sknjqsydccbxb/) | ? |
+| 2021-11-16 | Edward | ["Software Estimation Without Guessing" AMA](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccpbvb/) | George Dinwiddie |
 | 2021-11-02 | Edward | [Interviewing Interns and Judging Juniors](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccpbdb/) | TomA |
-| 2021-10-19 🎦 | Edward | [Example mapping - a collaborative technique to explore user requirements](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccnbzb/) | Jagandeep "Jagan Nice" Singh |
+| 2021-10-19 | Edward | [Example mapping - a collaborative technique to explore user requirements](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccnbzb/) | Jagandeep "Jagan Nice" Singh |
 | 2021-10-05 | Edward | [Hybrid Theory - Mixing Remote & In Person Working](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccnbhb/) | ? |
 | 2021-09-21 🎦 | Tom A | [Shipping the elephant, slice by slice](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/tfqqgsyccmbcc/) | Ivett |
 | 2021-09-07 🎦 | Edward | [Deliver value early and often in practice a.k.a. Lean Poker Express](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qfqqgsyccmbkb/) | Ivett |
