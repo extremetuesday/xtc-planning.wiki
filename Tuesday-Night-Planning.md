@@ -7,8 +7,8 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 |------------|------|-------|---------------------|
 | 2022-03-15 | Edward | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/sknjqsydcfbtb/) | ? |
 | 2022-04-05 | TomA | [How can we change team culture?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qmswqsydcgbhb/) | Mayur |
-| 2022-04-19 | Mayur/TomA | [Exercises in programming style, restyled](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/fsgqrsydcgbzb/) | Ivett? |
-| 2022-05-03 | ? | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ktgqrsydchbfb/) | ? |
+| 2022-04-19 | Mayur/TomA | [Cancelled](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/fsgqrsydcgbzb/) | - |
+| 2022-05-03 | Mayur | [Variations on a theme](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ktgqrsydchbfb/) | Ivett |
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
