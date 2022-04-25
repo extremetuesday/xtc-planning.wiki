@@ -5,13 +5,13 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2022-03-15 | Edward | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/sknjqsydcfbtb/) | ? |
-| 2022-04-05 | TomA | [How can we change team culture?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qmswqsydcgbhb/) | Mayur |
-| 2022-04-19 | Mayur/TomA | [Cancelled](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/fsgqrsydcgbzb/) | - |
 | 2022-05-03 | Mayur | [Variations on a theme](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ktgqrsydchbfb/) | Ivett |
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2022-04-19 | Mayur/TomA | [Cancelled](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/fsgqrsydcgbzb/) | - |
+| 2022-04-05 | TomA | [How can we change team culture?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qmswqsydcgbhb/) | Mayur |
+| 2022-03-15 | Edward | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/sknjqsydcfbtb/) | ? |
 | 2022-03-01 | TomJ | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qmswqsydcfbcb/) | TomJ |
 | 2022-02-15 | Mayur | [Adding features to a language makes a bad language worse](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/fsgqrsydcdbtb/) | Fox/Open |
 | 2022-02-01 | Edward | [Software Archeology? How to approach the Marie Celeste of software systems](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qmswqsydcdbcb/) | Jason Ayers |
