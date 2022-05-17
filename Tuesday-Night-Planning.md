@@ -5,8 +5,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2022-05-03 | Mayur | [Variations on a theme](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ktgqrsydchbfb/) | Ivett |
-| 2022-05-17 | Edward | [tbd](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/fsgqrsydchbwb/) | ? |
+| 2022-05-17 | Edward | [tbd](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/fsgqrsydchbwb/) | John (jr0cket) |
 | 2022-06-07 | ? | [tbd](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ktgqrsydcjbkb/) | ? |
 | 2022-06-21 | ? | [tbd](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/fsgqrsydcjbcc/) | ? |
 | 2022-07-05 | ? | [tbd](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ktgqrsydckbhb/) | ? |
@@ -14,6 +13,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
+| 2022-05-03 | Mayur | [Variations on a theme](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ktgqrsydchbfb/) | Ivett |
 | 2022-04-19 | Mayur/TomA | [Cancelled](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/fsgqrsydcgbzb/) | - |
 | 2022-04-05 | TomA | [How can we change team culture?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/qmswqsydcgbhb/) | Mayur |
 | 2022-03-15 | Edward | [TBD](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/sknjqsydcfbtb/) | ? |
