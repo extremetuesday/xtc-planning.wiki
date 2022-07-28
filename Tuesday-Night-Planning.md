@@ -13,7 +13,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
 | 2022-07-19 | Edward | [RoundTable @ 10 Queen St Pl](https://www.meetup.com/extreme-tuesday-club-xtc/events/ljfnvsydckbzb/) | Edward |
-| 2022-07-05 | Mayur | [i think this one didn't actually happen](https://www.meetup.com/extreme-tuesday-club-xtc/events/rsgnvsydckbhb/) | ? |
+| 2022-07-05 | Mayur | [*cancelled?*](https://www.meetup.com/extreme-tuesday-club-xtc/events/rsgnvsydckbhb/) | ? |
 | 2022-06-21 🎦 | TomA | [Shell Stagnation?](https://www.meetup.com/extreme-tuesday-club-xtc/events/ljfnvsydcjbcc/) | Keithy |
 | 2022-06-07 🎦 | Edward | [Adopting New Technologies - Why, When & How?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ktgqrsydcjbkb/) | Edward |
 | 2022-05-17 🎦 | Edward | [Clojure, Clojure, Clojure](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/fsgqrsydchbwb/) | John (jr0cket) 
