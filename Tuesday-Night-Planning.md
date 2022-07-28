@@ -18,7 +18,7 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 | 2022-06-07 🎦 | Edward | [Adopting New Technologies - Why, When & How?](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ktgqrsydcjbkb/) | Edward |
 | 2022-05-17 🎦 | Edward | [Clojure, Clojure, Clojure](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/fsgqrsydchbwb/) | John (jr0cket) 
 | 2022-05-03 🎦 | Mayur | [Variations on a theme](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/ktgqrsydchbfb/) | Ivett |
-| 2022-04-19 | Mayur/TomA | [Cancelled](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/fsgqrsydcgbzb/) | - |
+| 2022-04-19 | Mayur/TomA | [*cancelled*](https://www.meetup.com/eXtreme-Tuesday-Club-XTC/events/fsgqrsydcgbzb/) | - |
 | 2022-04-05 🎦 | TomA | [How can we change team culture?](https://www.meetup.com/extreme-tuesday-club-xtc/events/ktgqrsydcgbhb/) | Mayur |
 | 2022-03-15 ½🎦 | Edward | [How to sell a big refactor or rewrite to the business?](https://www.meetup.com/extreme-tuesday-club-xtc/events/fsgqrsydcfbtb/) | Ivett |
 | 2022-03-01 | TomJ | [Libraries vs Frameworks](https://www.meetup.com/extreme-tuesday-club-xtc/events/ktgqrsydcfbcb/) | TomJ |
