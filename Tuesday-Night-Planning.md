@@ -5,9 +5,9 @@ XTC Coordinators can volunteer to host an event. Put your name in the table belo
 
 | Date       | Host | Topic | Facilitator/Speaker |
 |------------|------|-------|---------------------|
-| 2022-08-02 🎦 | TomA | [tbd](https://www.meetup.com/extreme-tuesday-club-xtc/events/rsgnvsydclbdb/) | ? |
+| 2022-08-02 🎦 | TomA | [TBD](https://www.meetup.com/extreme-tuesday-club-xtc/events/rsgnvsydclbdb/) | ? |
 | 2022-08-16 | Edward | [Round Table @ 10 Queen St Pl](https://www.meetup.com/extreme-tuesday-club-xtc/events/cfmlwsydclbvb/) | Edward |
-| 2022-09-06 🎦 |  | [tbd](https://www.meetup.com/extreme-tuesday-club-xtc/events/rsgnvsydcmbjb/) | ? |
+| 2022-09-06 🎦 | ? | [TBD](https://www.meetup.com/extreme-tuesday-club-xtc/events/rsgnvsydcmbjb/) | ? |
 
 
 | Date       | Host | Topic | Facilitator/Speaker |
